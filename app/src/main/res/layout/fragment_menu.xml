@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MenuFragment">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <ListView
+            android:layout_above="@+id/tengah"
+            android:id="@+id/listview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+        <LinearLayout
+            android:layout_centerHorizontal="true"
+            android:id="@+id/tengah"
+            android:layout_above="@id/bayar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            >
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:text="Rp. "
+                android:layout_marginBottom="10dp"
+                android:textStyle="bold"
+                android:textSize="17dp"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/total"
+                android:layout_width="wrap_content"
+                android:text="0"
+                android:layout_marginBottom="10dp"
+                android:textStyle="bold"
+                android:textSize="17dp"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_width="160dp"
+            android:backgroundTint="@android:color/holo_blue_dark"
+            android:id="@+id/bayar"
+            android:textColor="@color/white"
+            android:background="@drawable/rounded_corner"
+            android:text="Bayar sekarang"
+            android:textAllCaps="false"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="20dp"
+            android:layout_alignParentBottom="true"
+            android:layout_height="wrap_content"/>
+    </RelativeLayout>
+</FrameLayout>
